@@ -4,7 +4,7 @@ A estrutura de pacotes destes microserviços segue uma abordagem pragmática bas
 
 ## 📂 Árvore de Diretórios
 ```text
-atividades.kaik.order
+br.com.accenture
 ├── api                 # 🌐 Porta de Entrada Síncrona (REST)
 │   ├── controller      # Recebe as requisições HTTP da sua CLI/Frontend
 │   └── dto             # Classes apenas para trafegar dados (Request/Response)
