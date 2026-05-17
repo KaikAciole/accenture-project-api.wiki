@@ -5,20 +5,20 @@ A estrutura de pacotes destes microserviços segue uma abordagem pragmática bas
 ## 📂 Árvore de Diretórios
 ```text
 br.com.accenture
-├── api                 # 🌐 Porta de Entrada Síncrona (REST)
+├── api                 # Porta de Entrada Síncrona (REST)
 │   ├── controller      # Recebe as requisições HTTP da sua CLI/Frontend
 │   └── dto             # Classes apenas para trafegar dados (Request/Response)
 │
-├── application         # ⚙️ Orquestração (Use Cases)
+├── application         # Orquestração (Use Cases)
 │   └── service         # Contém a lógica de negócio principal. Chama o banco e os eventos.
 │
-├── domain              # ❤️ O Coração do Negócio (Isolado)
+├── domain              # O Coração do Negócio (Isolado)
 │   ├── model           # Entidades (ex: Pedido, ItemPedido)
 │   ├── enums           # Enumeradores (ex: StatusPedido)
 │   ├── exception       # Exceções de negócio (ex: PedidoNaoEncontradoException)
 │   └── repository      # Apenas as INTERFACES que ditam os contratos do banco
 │
-└── infrastructure      # 🔌 O Mundo Externo (Adapters)
+└── infrastructure      # O Mundo Externo (Adapters)
     ├── persistence     # Implementações dos repositórios (Spring Data JPA)
     ├── messaging       # Comunicação assíncrona (RabbitMQ)
     │   ├── publisher   # Classes que enviam os eventos para as exchanges
